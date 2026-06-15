@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu · Himalaya, Riga · Himalayan, Nepali &amp; North-Indian Kitchen</title>
+  <meta name="description" content="The full Himalaya menu: Nepali soups and momos, tandoor and slow-cooked curries, biryani, thali sets, vegetarian dishes, desserts and drinks. Dine in central Riga or reserve a table." />
+  <meta name="theme-color" content="#f7f4ef" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Marcellus&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#menu-main">Skip to the menu</a>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav is-scrolled" id="nav" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Himalaya, home">
+        <svg class="brand__mark" viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+          <path d="M1 23 L9 6 L14 15 L20 2 L31 23 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">Himalaya</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="index.html#story">Story</a>
+        <a href="index.html#room">The Room</a>
+        <a href="index.html#visit">Visit</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="nav__phone" href="tel:+37120372938">+371 20 372 938</a>
+        <a class="btn btn--primary nav__cta" href="index.html#reserve">Reserve a table</a>
+      </div>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav__mobile" id="mobile-menu" aria-label="Menu" hidden data-mobile-menu>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="index.html#story">Story</a>
+      <a href="index.html#room">The Room</a>
+      <a href="index.html#visit">Visit</a>
+      <a class="btn btn--primary" href="index.html#reserve">Reserve a table</a>
+      <a class="nav__mobile-phone" href="tel:+37120372938">+371 20 372 938</a>
+    </nav>
+  </header>
+
+  <main id="menu-main" tabindex="-1">
+    <!-- ============================ HERO ============================ -->
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <p class="eyebrow">The menu</p>
+      <h1 class="menu-hero__title" id="menu-title">Everything we <em>cook</em>.</h1>
+      <p class="menu-hero__deck">
+        The food of Nepal, the north of India and the Himalayan foothills. Spices
+        ground each day, bread pulled from a live charcoal tandoor, curries given
+        the hours they ask for. Everything is made to order.
+      </p>
+      <p class="menu-hero__note">
+        Prices in euro. The full menu is also available in Latvian and Russian in
+        the restaurant. Please tell us about any allergies and we will adjust.
+      </p>
+    </section>
+
+    <!-- ============================ CATEGORY NAV ============================ -->
+    <nav class="menu-nav" aria-label="Menu sections">
+      <div class="menu-nav__inner">
+        <a href="#cat-soups">Soups</a>
+        <a href="#cat-starters">Starters</a>
+        <a href="#cat-salads">Salads</a>
+        <a href="#cat-vegetables">Vegetables</a>
+        <a href="#cat-meat">Meat &amp; Prawns</a>
+        <a href="#cat-rice">Rice &amp; Noodles</a>
+        <a href="#cat-biryani">Biryani</a>
+        <a href="#cat-thali">Thali Sets</a>
+        <a href="#cat-desserts">Desserts</a>
+        <a href="#cat-drinks">Drinks</a>
+      </div>
+    </nav>
+
+    <!-- ======================= SOUPS ======================= -->
+    <section class="mcat" id="cat-soups" aria-labelledby="t-soups">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">01 / Soups</p>
+          <h2 class="mcat__title" id="t-soups">Soups</h2>
+          <p class="mcat__note">Nepali and Himalayan broths, lentils and Thai favourites, garnished with fresh coriander.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-soup.jpg" loading="lazy" width="1000" height="625" alt="A warm bowl of spiced lentil soup swirled with cream and herbs" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Daal Soup</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+          <p class="mitem__desc">Authentic Nepali yellow lentil soup, finished with green coriander.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Noodles Soup</h3></div>
+          <p class="mitem__desc">Himalayan noodle soup with broccoli, carrot and Chinese cabbage, garnished with green onions.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li><li><span>Lamb</span><b>€5.50</b></li><li><span>Seafood</span><b>€5.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Garlic Soup</h3></div>
+          <p class="mitem__desc">A Nepali favourite with ginger and garlic paste, chopped cabbage and carrot.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Lemon Coriander Soup</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+          <p class="mitem__desc">Drops of lemon, fresh coriander, mushroom and Chinese cabbage.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Spinach Soup</h3></div>
+          <p class="mitem__desc">Spinach with a touch of garlic paste and green coriander.</p>
+          <ul class="mitem__opts"><li><span>Lentils</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Tomato Soup</h3></div>
+          <p class="mitem__desc">Fresh chopped tomatoes and special herbs.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Hot &amp; Sour Soup</h3></div>
+          <p class="mitem__desc">Chinese style, with cabbage, broccoli, bamboo shoot and baby corn.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Tom Yam Soup</h3></div>
+          <p class="mitem__desc">The Thai classic, hot and sour, with Thai herbs, lemon, mushroom and broccoli.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€3.50</b></li><li><span>Chicken</span><b>€4.50</b></li><li><span>Shrimps</span><b>€5.90</b></li><li><span>Tiger Prawns</span><b>€5.90</b></li><li><span>Seafood</span><b>€5.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chef's Special Soup</h3><span class="mitem__dots"></span><span class="mitem__price">€6.90</span></div>
+          <p class="mitem__desc">Vegetables, chicken and lamb, with a fried egg on top.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Riata</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+          <p class="mitem__desc">Lightly seasoned yoghurt with tomato, cucumber and spices.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Himalayan Flat Bread (Roti)</h3><span class="mitem__dots"></span><span class="mitem__price">€1.50</span></div>
+          <p class="mitem__desc">Stone-baked Himalayan-style flatbread, one piece.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= STARTERS ======================= -->
+    <section class="mcat" id="cat-starters" aria-labelledby="t-starters">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">02 / Starters</p>
+          <h2 class="mcat__title" id="t-starters">Starters</h2>
+          <p class="mcat__note">Hand-folded momos, crisp samosas and things to share before the table fills.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/dish-samosa.jpg" loading="lazy" width="1000" height="625" alt="Golden vegetable samosas on a wooden board with mint and tamarind chutney" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Shrimp Crisps</h3><span class="mitem__dots"></span><span class="mitem__price">€2.50</span></div>
+          <p class="mitem__desc">Deep-fried starch and prawn crisps.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Vegetable Spring Rolls <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€4.70</span></div>
+          <p class="mitem__desc">Pastry rolls filled with vegetables, 10 pieces.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Himalayan Chicken Spring Rolls</h3><span class="mitem__dots"></span><span class="mitem__price">€6.70</span></div>
+          <p class="mitem__desc">Chicken filet, rice noodles and vegetables, 3 pieces.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Steamed Momo Dumplings</h3></div>
+          <p class="mitem__desc">Dumplings filled with vegetables or meat.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€7.90</b></li><li><span>Chicken</span><b>€8.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chilli Momo Dumplings</h3></div>
+          <p class="mitem__desc">Momos fried in a spicy sauce.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€8.50</b></li><li><span>Chicken</span><b>€9.50</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Golden Sabjee Samosa <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€6.50</span></div>
+          <p class="mitem__desc">Crispy pastry with spiced potato and green peas, 3 pieces.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Paneer Pakora</h3><span class="mitem__dots"></span><span class="mitem__price">€7.50</span></div>
+          <p class="mitem__desc">Crispy fried homemade cottage cheese.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Golden Fried Prawns</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Crispy tiger prawns with sweet and sour sauce, 6 pieces.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Mixed Appetizers</h3><span class="mitem__dots"></span><span class="mitem__price">€15.00</span></div>
+          <p class="mitem__desc">Samosa, tiger prawns, dumplings and spring rolls, made to share.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Singapore Potatoes <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€6.90</span></div>
+          <p class="mitem__desc">Potatoes in sweet and sour sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chilli Potatoes <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€6.90</span></div>
+          <p class="mitem__desc">Potatoes in chilli sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Singapore Cauliflower <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€6.90</span></div>
+          <p class="mitem__desc">Cauliflower in sweet and sour sauce.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= SALADS ======================= -->
+    <section class="mcat" id="cat-salads" aria-labelledby="t-salads">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">03 / Salads</p>
+          <h2 class="mcat__title" id="t-salads">Salads</h2>
+          <p class="mcat__note">Fresh, crisp and light, on their own or alongside the kitchen.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-salad.jpg" loading="lazy" width="1000" height="625" alt="A bright bowl of fresh vegetables, leaves and chickpeas" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Fresh Vegetable Salad</h3><span class="mitem__dots"></span><span class="mitem__price">€3.20</span></div>
+          <p class="mitem__desc">Iceberg lettuce, cucumber, tomato, carrot, cabbage and capsicum.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Tuna Salad</h3><span class="mitem__dots"></span><span class="mitem__price">€3.90</span></div>
+          <p class="mitem__desc">Fresh vegetables topped with tuna.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Caesar Salad with Chicken</h3><span class="mitem__dots"></span><span class="mitem__price">€4.20</span></div>
+          <p class="mitem__desc">Chicken fillet, iceberg lettuce, Parmesan and croutons.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Tiger Prawn Salad</h3><span class="mitem__dots"></span><span class="mitem__price">€5.90</span></div>
+          <p class="mitem__desc">Cucumber, cherry tomato, cashews, pineapple, bean sprouts and tiger prawns with sweet chilli.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= VEGETABLE DISHES ======================= -->
+    <section class="mcat" id="cat-vegetables" aria-labelledby="t-vegetables">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">04 / Vegetable Dishes</p>
+          <h2 class="mcat__title" id="t-vegetables">Vegetable Dishes</h2>
+          <p class="mcat__note">Lentils, chickpeas, homemade paneer and garden vegetables in house-made sauces.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/hero-dish.jpg" loading="lazy" width="1000" height="625" alt="Paneer butter masala in a copper karahi with rice and papad" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Tadka Daal <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€6.90</span></div>
+          <p class="mitem__desc">Yellow lentils cooked with onion and tomato, green coriander.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Vegetable Masala <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Mixed vegetables in a special Nepali sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Stir-Fried Vegetables <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Broccoli, Chinese cabbage, eggplant and mushroom in oyster sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Matar Mushroom <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Green peas and mushroom in tomato sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chana Masala <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Chickpeas in masala sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chana Palak <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€5.90</span></div>
+          <p class="mitem__desc">Chickpeas with spinach in tomato sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Rajma Palak <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Red kidney beans with spinach in a special tomato sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chilli Baby Corn <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Baby corn in chilli sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Honey Eggplant</h3><span class="mitem__dots"></span><span class="mitem__price">€7.90</span></div>
+          <p class="mitem__desc">Eggplant glazed in honey with sesame seeds.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Palak Paneer</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Spinach cooked with homemade cheese and spices.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Butter Paneer</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Homemade cheese with butter in masala sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Matar Paneer</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Green peas with homemade cheese in masala sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chilli Paneer</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Homemade cheese with onion and capsicum in a spicy garlic sauce.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= MEAT & PRAWNS ======================= -->
+    <section class="mcat" id="cat-meat" aria-labelledby="t-meat">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">05 / Meat &amp; Prawn Dishes</p>
+          <h2 class="mcat__title" id="t-meat">Meat &amp; Prawn Dishes</h2>
+          <p class="mcat__note">Our sauce families, each cooked to order with your choice of chicken, tiger prawns or lamb.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/dish-butter-chicken.jpg" loading="lazy" width="1000" height="625" alt="Chicken curry in a rich tomato sauce with naan" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Sweet &amp; Sour</h3></div>
+          <p class="mitem__desc">Chinese-style sweet and sour sauce with pineapple, capsicum and carrot.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€8.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Ginger &amp; Garlic</h3></div>
+          <p class="mitem__desc">Famous sauce of ginger and garlic paste with onion and capsicum.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€8.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Himalaya Special</h3></div>
+          <p class="mitem__desc">Traditional Himalayan sauce with aromatic herbs and spices, fresh coriander.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€8.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Honey Sauce</h3></div>
+          <p class="mitem__desc">Sweet sauce with a touch of honey, onion and sesame seeds.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€9.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chilli</h3></div>
+          <p class="mitem__desc">Homemade ketchup and soy sauce with carrot, capsicum and onion.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€9.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">With Spinach</h3></div>
+          <p class="mitem__desc">Fresh spinach with a specially made sauce and spices, green coriander.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€8.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Vindaloo <span class="mitem__tag">Spicy</span></h3></div>
+          <p class="mitem__desc">The spiciest dish in the house, made to the chef's own recipe.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€9.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li><li><span>Lamb</span><b>€13.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Oyster Sauce</h3></div>
+          <p class="mitem__desc">Thick, rich brown oyster sauce with vegetables and green onions.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€8.90</b></li><li><span>Tiger Prawns</span><b>€11.90</b></li></ul>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chana Chicken</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Chicken with peas in masala sauce, green coriander.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chicken Shanghai</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Chicken with carrot, broccoli, bamboo shoot and baby corn in a special sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chicken Mango</h3><span class="mitem__dots"></span><span class="mitem__price">€9.90</span></div>
+          <p class="mitem__desc">Chicken in mango sauce, topped with fresh mango.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chicken Manchurian</h3><span class="mitem__dots"></span><span class="mitem__price">€9.90</span></div>
+          <p class="mitem__desc">Chicken in sweet and spicy sauce with capsicum and green onion.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chicken with Eggplant</h3><span class="mitem__dots"></span><span class="mitem__price">€8.90</span></div>
+          <p class="mitem__desc">Chicken and eggplant in oyster sauce.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Sizzler</h3></div>
+          <p class="mitem__desc">The chef's special sizzler, served with potatoes and salad.</p>
+          <ul class="mitem__opts"><li><span>Chicken</span><b>€11.90</b></li><li><span>Tiger Prawns</span><b>€13.90</b></li><li><span>Lamb</span><b>€14.90</b></li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= RICE & NOODLES ======================= -->
+    <section class="mcat" id="cat-rice" aria-labelledby="t-rice">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">06 / Rice &amp; Noodles</p>
+          <h2 class="mcat__title" id="t-rice">Rice &amp; Noodles</h2>
+          <p class="mcat__note">Fragrant basmati and wok-fried noodles. Two prices show the regular and large portions.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-noodles.jpg" loading="lazy" width="1000" height="625" alt="A plate of wok-fried noodles with vegetables" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Plain White Basmati Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€2.70 / 3.70</span></div></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Cumin Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€3.10 / 4.10</span></div><p class="mitem__desc">Basmati rice with cumin seeds.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Vegetable Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€3.40 / 4.40</span></div><p class="mitem__desc">Basmati with green beans, green peas and carrot.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Pineapple Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€4.10 / 5.10</span></div><p class="mitem__desc">Basmati with pineapple, sweet corn and cashew nut.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Mango Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€4.10 / 5.10</span></div><p class="mitem__desc">Basmati with mango, capsicum and dried fruit.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Egg Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€3.95 / 5.30</span></div><p class="mitem__desc">Basmati with egg, carrot, beans and peas.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Chicken Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€5.30 / 6.50</span></div><p class="mitem__desc">Basmati with chicken, egg and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Shrimp Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€5.40 / 6.70</span></div><p class="mitem__desc">Basmati with shrimps, egg, vegetables and cashew.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Mixed Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€5.90 / 7.20</span></div><p class="mitem__desc">Basmati with chicken, shrimps, egg and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Lamb Fried Rice</h3><span class="mitem__dots"></span><span class="mitem__price">€7.10 / 8.30</span></div><p class="mitem__desc">Basmati with lamb, green peas and carrot.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Vegetable Fried Noodles <span class="mitem__tag">Vegan-friendly</span></h3><span class="mitem__dots"></span><span class="mitem__price">€3.40 / 4.40</span></div><p class="mitem__desc">Noodles with cabbage, carrot, capsicum, green beans and broccoli.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Egg Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€3.95 / 5.30</span></div><p class="mitem__desc">Noodles with egg and mixed vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Chicken Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€5.30 / 6.50</span></div><p class="mitem__desc">Noodles with chicken filet, egg and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Shrimp Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€5.40 / 6.70</span></div><p class="mitem__desc">Noodles with shrimps, egg and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Mixed Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€5.90 / 7.20</span></div><p class="mitem__desc">Noodles with chicken, shrimps, egg and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Lamb Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€7.10 / 8.30</span></div><p class="mitem__desc">Noodles with sliced lamb, bamboo shoots and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Tiger Prawn Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€7.10 / 8.30</span></div><p class="mitem__desc">Noodles with tiger prawns, broccoli, baby corn and Chinese cabbage.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Mixed Seafood Fried Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€7.10 / 8.30</span></div><p class="mitem__desc">Noodles with mixed seafood and vegetables.</p></li>
+        <li class="mitem"><div class="mitem__row"><h3 class="mitem__name">Himalayan Special Chicken Noodles</h3><span class="mitem__dots"></span><span class="mitem__price">€7.00 / 8.00</span></div><p class="mitem__desc">Fried noodles topped with the chef's special chicken.</p></li>
+      </ul>
+    </section>
+
+    <!-- ======================= BIRYANI ======================= -->
+    <section class="mcat" id="cat-biryani" aria-labelledby="t-biryani">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">07 / Biryani</p>
+          <h2 class="mcat__title" id="t-biryani">Biryani</h2>
+          <p class="mcat__note">A classic of the south, basmati layered and cooked in a special masala. Regular and large portions.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/dish-biryani.jpg" loading="lazy" width="1000" height="625" alt="Chicken biryani with saffron basmati, mint and fried onion" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Biryani</h3></div>
+          <p class="mitem__desc">Basmati rice cooked with your choice in a special masala sauce.</p>
+          <ul class="mitem__opts"><li><span>Vegetarian</span><b>€5.50 / 6.50</b></li><li><span>Chicken</span><b>€7.20 / 8.30</b></li><li><span>Lamb</span><b>€9.90 / 11.20</b></li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= THALI SETS ======================= -->
+    <section class="mcat" id="cat-thali" aria-labelledby="t-thali">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">08 / Nepali Thali Sets</p>
+          <h2 class="mcat__title" id="t-thali">Nepali Thali Sets</h2>
+          <p class="mcat__note">A complete plate: a curry, rice, roti chapatti, salad, lentil daal and sides. Regular and large.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-thali.jpg" loading="lazy" width="1000" height="625" alt="A traditional Nepali thali plate with curries, roti, rice and lassi" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Vegetarian Thali</h3><span class="mitem__dots"></span><span class="mitem__price">€9.90 / 11.50</span></div>
+          <p class="mitem__desc">Green peas and mushroom masala, rice, roti chapatti, fresh salad, lentil daal and chilli cottage cheese.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Chicken Thali</h3><span class="mitem__dots"></span><span class="mitem__price">€11.90 / 13.50</span></div>
+          <p class="mitem__desc">Chicken masala, rice, roti chapatti, fresh salad, lentil daal and spinach with cottage cheese.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Lamb Thali</h3><span class="mitem__dots"></span><span class="mitem__price">€13.90 / 15.50</span></div>
+          <p class="mitem__desc">Indian-style lamb, rice, roti chapatti, fresh salad, lentil daal and stir-fried vegetables.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Prawn Thali</h3><span class="mitem__dots"></span><span class="mitem__price">€13.90 / 15.50</span></div>
+          <p class="mitem__desc">Tiger prawns in masala, rice, roti chapatti, fresh salad, lentil daal and vegetables.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= DESSERTS ======================= -->
+    <section class="mcat" id="cat-desserts" aria-labelledby="t-desserts">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">09 / Desserts</p>
+          <h2 class="mcat__title" id="t-desserts">Desserts</h2>
+          <p class="mcat__note">Something sweet to finish, from gulab jamun to a Nepali yoghurt pudding.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-dessert.jpg" loading="lazy" width="1000" height="625" alt="Little jars of creamy yoghurt pudding topped with fruit" /></figure>
+      </header>
+      <ul class="mitems">
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Mixed Ice Cream</h3><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div>
+          <p class="mitem__desc">Vanilla and chocolate ice cream, finished with chocolate.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Banana Boat</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+          <p class="mitem__desc">Fresh banana with assorted ice creams and chocolate.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Gulab Jamun</h3><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div>
+          <p class="mitem__desc">Dried-milk dumplings in sweet syrup, served with ice cream.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Fried Banana with Ice Cream</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Fried Apple with Ice Cream</h3><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Himalayan Fried Fruits with Ice Cream</h3><span class="mitem__dots"></span><span class="mitem__price">€5.90</span></div>
+          <p class="mitem__desc">Apple, banana and pineapple, fried, with ice cream.</p>
+        </li>
+        <li class="mitem">
+          <div class="mitem__row"><h3 class="mitem__name">Nepali Yoghurt Pudding</h3><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div>
+          <p class="mitem__desc">Apple, banana and dried fruit with yoghurt, coconut and chocolate.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ======================= DRINKS ======================= -->
+    <section class="mcat" id="cat-drinks" aria-labelledby="t-drinks">
+      <header class="mcat__head">
+        <div class="mcat__intro">
+          <p class="mcat__num">10 / Drinks</p>
+          <h2 class="mcat__title" id="t-drinks">Drinks</h2>
+          <p class="mcat__note">Masala chai, house lassi, soft drinks and a small bar of beer, wine and cocktails.</p>
+        </div>
+        <figure class="mcat__media"><img src="assets/img/menu-drinks.jpg" loading="lazy" width="1000" height="625" alt="A cup of spiced masala tea on a linen cloth" /></figure>
+      </header>
+
+      <div class="mdrink-group">
+        <h3 class="mdrink-sub">Tea &amp; Coffee</h3>
+        <ul class="mitems mitems--tight">
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Tea, pot: green, black, peppermint or ginger-lemon</h4><span class="mitem__dots"></span><span class="mitem__price">€1.40</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Masala Tea with Milk, cup</h4><span class="mitem__dots"></span><span class="mitem__price">€2.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Masala Tea with Milk, pot</h4><span class="mitem__dots"></span><span class="mitem__price">€5.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Espresso</h4><span class="mitem__dots"></span><span class="mitem__price">€1.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Black Coffee</h4><span class="mitem__dots"></span><span class="mitem__price">€1.80</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Coffee with Milk</h4><span class="mitem__dots"></span><span class="mitem__price">€2.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Cappuccino</h4><span class="mitem__dots"></span><span class="mitem__price">€2.20</span></div></li>
+        </ul>
+      </div>
+
+      <div class="mdrink-group">
+        <h3 class="mdrink-sub">Lassi &amp; Ice-Cream Cocktails</h3>
+        <ul class="mitems mitems--tight">
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Mango Lassi (0.33L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Banana Lassi (0.33L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Salt Lassi (0.33L)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.80</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Ice-Cream Cocktail, Banana (0.45L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Ice-Cream Cocktail, Mango (0.45L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div></li>
+        </ul>
+      </div>
+
+      <div class="mdrink-group">
+        <h3 class="mdrink-sub">Soft Drinks</h3>
+        <ul class="mitems mitems--tight">
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Still / Sparkling / Soda Water (0.33L)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Juice: orange, apple, tomato or multifruit (0.33L)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.40</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Kvass (0.5L)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.70</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Coke / Fanta / Sprite (0.5L)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.70</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Red Bull (0.25L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.50</span></div></li>
+        </ul>
+      </div>
+
+      <div class="mdrink-group">
+        <h3 class="mdrink-sub">Beer, Wine &amp; Spirits</h3>
+        <ul class="mitems mitems--tight">
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Tervete Beer (0.5L)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.90</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Valmiermuiža Beer, light or dark (0.5L)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.20</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Vodka, Russian Standard (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€2.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Vodka, Moskovskaya (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€1.60</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Tullamore Dew (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Jägermeister (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Jack Daniel's (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.70</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Metaxa (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Bacardi (50ml)</h4><span class="mitem__dots"></span><span class="mitem__price">€3.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Red or White Wine, J.P. Chenet (0.25L)</h4><span class="mitem__dots"></span><span class="mitem__price">€4.50</span></div></li>
+        </ul>
+      </div>
+
+      <div class="mdrink-group">
+        <h3 class="mdrink-sub">Cocktails</h3>
+        <ul class="mitems mitems--tight">
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Vodka Soda</h4><span class="mitem__dots"></span><span class="mitem__price">€5.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Madras: vodka, orange, cranberry</h4><span class="mitem__dots"></span><span class="mitem__price">€5.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Screwdriver: vodka, orange</h4><span class="mitem__dots"></span><span class="mitem__price">€5.00</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Cuba Libre: rum, coke</h4><span class="mitem__dots"></span><span class="mitem__price">€5.50</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Whiskey &amp; Coke</h4><span class="mitem__dots"></span><span class="mitem__price">€5.90</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Whiskey Sour</h4><span class="mitem__dots"></span><span class="mitem__price">€5.90</span></div></li>
+          <li class="mitem"><div class="mitem__row"><h4 class="mitem__name">Jäger Bomb: Jägermeister, Red Bull</h4><span class="mitem__dots"></span><span class="mitem__price">€5.50</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= CHEF'S NOTE ======================= -->
+    <section class="chef-note" aria-labelledby="chef-title">
+      <div class="chef-note__inner">
+        <p class="eyebrow">From the kitchen</p>
+        <p class="chef-note__q" id="chef-title">“Most of the dishes here are my own recipes, refined over the years and cooked fresh every single day.”</p>
+        <p>
+          My name is Bam Bahadur Bhandari. I was born and raised in Nepal, and for
+          the last nine years Latvia has been home. Seven of those years I spent as
+          a head chef at the Gan Bei restaurant, and somewhere along the way I fell
+          in love with this country and its people. That is what led me to open a
+          kitchen of my own: to give people food that is genuinely good for them and
+          full of flavour. We are a small family business, built on love and
+          tradition, and every curry and sauce is made here from freshly chosen
+          ingredients.
+        </p>
+        <p class="chef-note__sign">Bam Bahadur Bhandari<small>Chef &amp; owner, Himalaya</small></p>
+      </div>
+    </section>
+
+    <p class="menu-foot-note">
+      Two prices indicate regular and large portions. Our food may contain
+      allergens; please let us know about any food allergy before you order. Dishes
+      can be made milder or spicier to taste.
+    </p>
+
+    <!-- ======================= CTA ======================= -->
+    <section class="menu-cta" aria-labelledby="menu-cta-title">
+      <h2 id="menu-cta-title">Hungry yet?</h2>
+      <p>Book a table and we will have it waiting.</p>
+      <a class="btn btn--primary btn--lg" href="index.html#reserve">Reserve a table</a>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="index.html" aria-label="Himalaya, home">
+          <svg class="brand__mark" viewBox="0 0 32 24" aria-hidden="true">
+            <path d="M1 23 L9 6 L14 15 L20 2 L31 23 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand__name">Himalaya</span>
+        </a>
+        <p class="footer__tag">Himalayan, Nepali &amp; North-Indian kitchen. Central Riga, by the Old Town.</p>
+        <a class="btn btn--light" href="index.html#reserve">Reserve a table</a>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#room">The room</a>
+        <a href="index.html#visit">Visit &amp; hours</a>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Contact</h3>
+        <a href="tel:+37120372938">+371 20 372 938</a>
+        <a href="mailto:reservations@himalaya.lv">reservations@himalaya.lv</a>
+        <p class="footer__addr">Blaumaņa iela 14, Rīga</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Himalaya on Instagram">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Himalaya on Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <p>© <span data-year>2026</span> Himalaya, Riga. All rights reserved.</p>
+      <p>Book direct, always.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

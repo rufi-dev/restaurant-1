@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himalaya · Himalayan Kitchen in Riga · Reserve a Table</title>
+  <meta name="description" content="Himalaya is a family-run Himalayan, Nepali and North-Indian kitchen in central Riga. Tandoor, slow-cooked curries and warm hospitality. Reserve your table direct in under a minute." />
+  <meta name="theme-color" content="#f7f4ef" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Himalaya · Himalayan Kitchen in Riga" />
+  <meta property="og:description" content="Tandoor, slow-cooked curries and warm hospitality in the heart of Riga. Reserve your table direct." />
+  <meta property="og:image" content="assets/img/hero-dish.jpg" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Marcellus&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <a class="skip-link" href="#reserve">Skip to reservations</a>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav" id="nav" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Himalaya, home">
+        <svg class="brand__mark" viewBox="0 0 32 24" aria-hidden="true" focusable="false">
+          <path d="M1 23 L9 6 L14 15 L20 2 L31 23 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="20" cy="2" r="0" />
+        </svg>
+        <span class="brand__name">Himalaya</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="#story">Story</a>
+        <a href="#room">The Room</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="nav__phone" href="tel:+37120372938">+371 20 372 938</a>
+        <a class="btn btn--primary nav__cta" href="#reserve">Reserve a table</a>
+      </div>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav__mobile" id="mobile-menu" aria-label="Menu" hidden data-mobile-menu>
+      <a href="menu.html">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#room">The Room</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--primary" href="#reserve">Reserve a table</a>
+      <a class="nav__mobile-phone" href="tel:+37120372938">+371 20 372 938</a>
+    </nav>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <!-- ============================ HERO ============================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__text reveal">
+        <p class="eyebrow">Himalayan Kitchen · Riga</p>
+        <h1 class="hero__title" id="hero-title">
+          The taste of the
+          <span class="hero__title-accent">Himalayas</span>,
+          in the heart of Riga.
+        </h1>
+        <p class="hero__deck">
+          A family kitchen of charcoal tandoor, slow-cooked curries and mountain
+          spice. Sit down to dinner a few minutes from the Old Town, and book
+          your table in under a minute.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#reserve">Reserve a table</a>
+          <a class="btn btn--ghost btn--lg" href="menu.html">View the menu</a>
+        </div>
+        <ul class="hero__meta" aria-label="At a glance">
+          <li>
+            <span class="hero__meta-k" data-open-indicator>Open today</span>
+            <span class="hero__meta-v" data-hours-today>12:00 – 22:00</span>
+          </li>
+          <li>
+            <span class="hero__meta-k">Find us</span>
+            <span class="hero__meta-v">Central Riga, by the Old Town</span>
+          </li>
+          <li>
+            <span class="hero__meta-k">Booking</span>
+            <span class="hero__meta-v">Direct · instant confirmation</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero__media reveal" data-reveal-delay="1">
+        <figure class="hero__figure">
+          <img src="assets/img/hero-dish.jpg" width="700" height="900"
+            alt="Paneer butter masala simmering in a copper karahi, with saffron basmati and crisp papad" />
+        </figure>
+
+        <!-- Signature circular seal -->
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs>
+              <path id="seal-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+            </defs>
+            <text>
+              <textPath href="#seal-path" startOffset="0">
+                BOOK DIRECT · HIMALAYA RIGA · RESERVE A TABLE ·
+              </textPath>
+            </text>
+          </svg>
+          <svg class="seal__mark" viewBox="0 0 32 24" aria-hidden="true">
+            <path d="M3 22 L11 7 L16 15 L21 4 L29 22 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ STORY ============================ -->
+    <section class="story" id="story" aria-labelledby="story-title">
+      <figure class="story__media reveal">
+        <img src="assets/img/story.jpg" loading="lazy" width="900" height="1100"
+          alt="A dark karahi of slow-cooked lamb bhuna with fresh coriander and warm naan" />
+      </figure>
+      <div class="story__text reveal" data-reveal-delay="1">
+        <p class="eyebrow">Our table</p>
+        <h2 class="section-title" id="story-title">A family table, carried down from the mountains.</h2>
+        <p>
+          Himalaya began the way every good kitchen does: a family, a handful of
+          recipes, and the conviction that a meal should feel like an invitation.
+          We cook the food of the high valleys: Nepal, the north of India, the
+          Himalayan foothills. All of it the way it is cooked at home.
+        </p>
+        <p>
+          Spices are toasted and ground each day. Bread is pulled to order from a
+          live charcoal tandoor. Curries are given the hours they ask for. Nothing
+          is rushed except, perhaps, how quickly the table fills.
+        </p>
+        <blockquote class="pull">
+          “Come as a guest, leave as family.”
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================ DISHES ============================ -->
+    <section class="dishes" id="dishes" aria-labelledby="dishes-title">
+      <header class="section-head reveal">
+        <div>
+          <p class="eyebrow">From the kitchen</p>
+          <h2 class="section-title" id="dishes-title">Signature plates</h2>
+        </div>
+        <p class="section-head__note">
+          A short look at the menu. Everything is made to order; tell us about
+          allergies or heat and the kitchen will adjust.
+        </p>
+      </header>
+
+      <div class="dishes__grid">
+        <article class="dish dish--feature reveal">
+          <figure class="dish__media">
+            <img src="assets/img/dish-feast.jpg" loading="lazy" width="800" height="800"
+              alt="Two karahi curries with bowls of fragrant basmati rice, served to share" />
+          </figure>
+          <div class="dish__body">
+            <div class="dish__head">
+              <h3 class="dish__name">The Sharing Feast</h3>
+              <span class="dish__price">€29 <small>for two</small></span>
+            </div>
+            <p class="dish__desc">
+              Our table, your way: two house curries, dal makhani, saffron
+              basmati, fresh-pulled naan and a plate of pickles. The easiest way
+              to taste the kitchen.
+            </p>
+            <p class="dish__tag">Best for sharing</p>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-reveal-delay="1">
+          <figure class="dish__media">
+            <img src="assets/img/dish-butter-chicken.jpg" loading="lazy" width="700" height="500"
+              alt="Butter chicken in a glossy tomato cream sauce with charred naan" />
+          </figure>
+          <div class="dish__body">
+            <div class="dish__head">
+              <h3 class="dish__name">Butter Chicken</h3>
+              <span class="dish__price">€14.50</span>
+            </div>
+            <p class="dish__desc">Tandoor-charred chicken in a silky tomato and fenugreek cream.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-reveal-delay="2">
+          <figure class="dish__media">
+            <img src="assets/img/dish-lamb.jpg" loading="lazy" width="700" height="500"
+              alt="Slow-cooked Himalayan lamb curry finished with fresh coriander" />
+          </figure>
+          <div class="dish__body">
+            <div class="dish__head">
+              <h3 class="dish__name">Himalayan Lamb Curry</h3>
+              <span class="dish__price">€16.90</span>
+            </div>
+            <p class="dish__desc">Slow-cooked lamb, mountain spice, ginger and coriander.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-reveal-delay="1">
+          <figure class="dish__media">
+            <img src="assets/img/dish-biryani.jpg" loading="lazy" width="700" height="500"
+              alt="Chicken biryani layered with saffron basmati, mint and fried onion" />
+          </figure>
+          <div class="dish__body">
+            <div class="dish__head">
+              <h3 class="dish__name">Chicken Biryani</h3>
+              <span class="dish__price">€13.90</span>
+            </div>
+            <p class="dish__desc">Saffron basmati layered with spiced chicken, mint and crisp onion.</p>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-reveal-delay="2">
+          <figure class="dish__media">
+            <img src="assets/img/dish-samosa.jpg" loading="lazy" width="700" height="500"
+              alt="Hand-folded vegetable samosas on a wooden board with mint and tamarind chutney" />
+          </figure>
+          <div class="dish__body">
+            <div class="dish__head">
+              <h3 class="dish__name">Vegetable Samosa</h3>
+              <span class="dish__price">€5.50</span>
+            </div>
+            <p class="dish__desc">Hand-folded pastry, spiced potato and pea, tamarind and mint.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="dishes__more reveal">
+        <a class="link-underline" href="menu.html">Explore the full menu</a>
+        <span aria-hidden="true">·</span>
+        <a class="link-underline" href="#reserve">Reserve a table</a>
+        <span aria-hidden="true">·</span>
+        <a class="link-underline" href="#visit">See opening hours</a>
+      </p>
+    </section>
+
+    <!-- ============================ THE ROOM ============================ -->
+    <section class="room" id="room" aria-labelledby="room-title">
+      <div class="room__media">
+        <img src="assets/img/room.jpg" loading="lazy" width="1600" height="1067"
+          alt="Warm terracotta dining room with leather booths, soft lamplight and set tables" />
+      </div>
+      <div class="room__overlay reveal">
+        <p class="eyebrow eyebrow--light">The room</p>
+        <h2 class="section-title section-title--light" id="room-title">An unhurried evening, warmly lit.</h2>
+        <p class="room__text">
+          Low light, copper, and the smell of charcoal and cardamom. The room
+          seats couples and big tables alike, and it fills quickly on weekends.
+          Book ahead and we will have your table waiting.
+        </p>
+        <a class="btn btn--light btn--lg" href="#reserve">Reserve your evening</a>
+      </div>
+    </section>
+
+    <!-- ============================ RESERVE ============================ -->
+    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve__inner">
+        <div class="reserve__pitch reveal">
+          <p class="eyebrow eyebrow--light">Reservations</p>
+          <h2 class="section-title section-title--light" id="reserve-title">Reserve your table.</h2>
+          <p class="reserve__lede">
+            Book directly with the restaurant. No phone tag, no waiting on a
+            reply, no third-party fees.
+          </p>
+          <ul class="reserve__benefits">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Instant confirmation.</strong> Your table is held the moment you book.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Choose your time.</strong> Pick the exact sitting that suits you.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span><strong>Free to change.</strong> Plans shift; adjust or cancel any time.</span>
+            </li>
+          </ul>
+          <p class="reserve__call">
+            Prefer to talk? Call us on
+            <a href="tel:+37120372938">+371 20 372 938</a>.
+          </p>
+        </div>
+
+        <div class="reserve__card reveal" data-reveal-delay="1">
+          <!-- ============ BOOKING FLOW ============ -->
+          <form class="booking" id="booking" novalidate aria-labelledby="booking-heading">
+            <h3 class="booking__heading" id="booking-heading">Book a table</h3>
+
+            <ol class="booking__progress" data-progress>
+              <li data-step-dot="1" class="is-active"><span>1</span> When &amp; who</li>
+              <li data-step-dot="2"><span>2</span> Your details</li>
+            </ol>
+
+            <!-- STEP 1 -->
+            <fieldset class="booking__step is-active" data-step="1">
+              <legend class="visually-hidden">When and who</legend>
+
+              <div class="field">
+                <span class="field__label" id="party-label">Party size</span>
+                <div class="chips" role="radiogroup" aria-labelledby="party-label" data-chips="party">
+                  <label class="chip"><input type="radio" name="party" value="1"><span>1</span></label>
+                  <label class="chip"><input type="radio" name="party" value="2" checked><span>2</span></label>
+                  <label class="chip"><input type="radio" name="party" value="3"><span>3</span></label>
+                  <label class="chip"><input type="radio" name="party" value="4"><span>4</span></label>
+                  <label class="chip"><input type="radio" name="party" value="5"><span>5</span></label>
+                  <label class="chip"><input type="radio" name="party" value="6"><span>6</span></label>
+                  <label class="chip"><input type="radio" name="party" value="7"><span>7</span></label>
+                  <label class="chip"><input type="radio" name="party" value="8"><span>8</span></label>
+                  <label class="chip"><input type="radio" name="party" value="9+"><span>9+</span></label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="bk-date">Date</label>
+                <input class="input" type="date" id="bk-date" name="date" required aria-describedby="bk-date-readback err-date" />
+                <p class="field__hint" id="bk-date-readback" data-date-readback aria-live="polite"></p>
+                <p class="field__error" id="err-date" data-error-for="date" hidden>Please choose a date.</p>
+              </div>
+
+              <div class="field">
+                <span class="field__label" id="time-label">Time</span>
+                <div class="time-groups" data-chips="time" role="radiogroup" aria-labelledby="time-label" aria-describedby="err-time">
+                  <p class="time-groups__title" id="time-lunch">Lunch</p>
+                  <div class="chips chips--time" role="group" aria-labelledby="time-lunch">
+                    <label class="chip"><input type="radio" name="time" value="12:00"><span>12:00</span></label>
+                    <label class="chip"><input type="radio" name="time" value="12:30"><span>12:30</span></label>
+                    <label class="chip"><input type="radio" name="time" value="13:00"><span>13:00</span></label>
+                    <label class="chip"><input type="radio" name="time" value="13:30"><span>13:30</span></label>
+                    <label class="chip"><input type="radio" name="time" value="14:00"><span>14:00</span></label>
+                  </div>
+                  <p class="time-groups__title" id="time-dinner">Dinner</p>
+                  <div class="chips chips--time" role="group" aria-labelledby="time-dinner">
+                    <label class="chip"><input type="radio" name="time" value="18:00"><span>18:00</span></label>
+                    <label class="chip"><input type="radio" name="time" value="18:30"><span>18:30</span></label>
+                    <label class="chip"><input type="radio" name="time" value="19:00" checked><span>19:00</span></label>
+                    <label class="chip"><input type="radio" name="time" value="19:30"><span>19:30</span></label>
+                    <label class="chip"><input type="radio" name="time" value="20:00"><span>20:00</span></label>
+                    <label class="chip"><input type="radio" name="time" value="20:30"><span>20:30</span></label>
+                    <label class="chip"><input type="radio" name="time" value="21:00"><span>21:00</span></label>
+                  </div>
+                </div>
+                <p class="field__error" id="err-time" data-error-for="time" hidden>Please choose a time.</p>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="button" data-next>Continue</button>
+            </fieldset>
+
+            <!-- STEP 2 -->
+            <fieldset class="booking__step" data-step="2" hidden>
+              <legend class="visually-hidden">Your details</legend>
+
+              <button class="booking__back" type="button" data-back>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Back
+              </button>
+
+              <div class="field">
+                <label class="field__label" for="bk-name">Full name</label>
+                <input class="input" type="text" id="bk-name" name="name" autocomplete="name" required aria-describedby="err-name" />
+                <p class="field__error" id="err-name" data-error-for="name" hidden>Please tell us your name.</p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label class="field__label" for="bk-email">Email</label>
+                  <input class="input" type="email" id="bk-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="err-email" />
+                  <p class="field__error" id="err-email" data-error-for="email" hidden>Enter a valid email.</p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="bk-phone">Phone <span class="field__optional">(optional)</span></label>
+                  <input class="input" type="tel" id="bk-phone" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="err-phone" />
+                  <p class="field__error" id="err-phone" data-error-for="phone" hidden>Enter a valid phone number.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="bk-occasion">Occasion <span class="field__optional">(optional)</span></label>
+                <select class="input" id="bk-occasion" name="occasion">
+                  <option value="">No special occasion</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Celebration">Celebration</option>
+                  <option value="Business">Business dinner</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="bk-notes">Anything we should know? <span class="field__optional">(optional)</span></label>
+                <textarea class="input" id="bk-notes" name="notes" rows="3" placeholder="Allergies, a window seat, a high chair…"></textarea>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit" data-submit>
+                <span data-submit-label>Confirm reservation</span>
+              </button>
+              <p class="booking__fineprint">
+                We will email you a confirmation right away. No account needed.
+              </p>
+            </fieldset>
+          </form>
+
+          <!-- SUCCESS -->
+          <div class="booking__success" data-success hidden tabindex="-1" aria-labelledby="booking-success-heading" aria-describedby="booking-success-lede">
+            <div class="booking__success-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="booking__heading" id="booking-success-heading">Your table is requested</h3>
+            <p class="booking__success-lede" id="booking-success-lede" data-success-lede>
+              Thank you. A confirmation is on its way to your inbox.
+            </p>
+            <dl class="booking__summary" data-summary></dl>
+            <button class="btn btn--ghost-dark btn--block" type="button" data-modify>Make a change</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ VISIT ============================ -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit__info reveal">
+        <p class="eyebrow">Visit</p>
+        <h2 class="section-title" id="visit-title">Find us in central Riga.</h2>
+
+        <div class="visit__block">
+          <h3 class="visit__label">Address</h3>
+          <p class="visit__addr">
+            Blaumaņa iela 14<br />
+            Centra rajons, Rīga, LV-1011<br />
+            Latvia
+          </p>
+          <a class="link-underline" href="https://www.google.com/maps/place/Himalaya+Restaurant+Vecriga+(Old+Town)/@56.9410419,24.1177071,12z/data=!4m10!1m2!2m1!1srestaurants!3m6!1s0x46eecffde625740f:0x2b3a940c3d835f0e!8m2!3d56.9504343!4d24.1046541" target="_blank" rel="noopener">Get directions ↗</a>
+        </div>
+
+        <div class="visit__block">
+          <h3 class="visit__label">Opening hours</h3>
+          <table class="hours" data-hours-table>
+            <tbody>
+              <tr><th scope="row">Monday – Friday</th><td>11:00 – 21:30</td></tr>
+              <tr><th scope="row">Saturday – Sunday</th><td>13:00 – 21:30</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="visit__block visit__contact">
+          <div>
+            <h3 class="visit__label">Reservations</h3>
+            <a class="visit__big-link" href="tel:+37120372938">+371 20 372 938</a>
+          </div>
+          <div>
+            <h3 class="visit__label">Email</h3>
+            <a class="visit__big-link" href="mailto:reservations@himalaya.lv">reservations@himalaya.lv</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="visit__map reveal" data-reveal-delay="1">
+        <iframe
+          title="Map showing Himalaya restaurant in central Riga"
+          src="https://www.google.com/maps?q=56.9504343,24.1046541&z=15&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="Himalaya, home">
+          <svg class="brand__mark" viewBox="0 0 32 24" aria-hidden="true">
+            <path d="M1 23 L9 6 L14 15 L20 2 L31 23 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand__name">Himalaya</span>
+        </a>
+        <p class="footer__tag">Himalayan, Nepali &amp; North-Indian kitchen. Central Riga, by the Old Town.</p>
+        <a class="btn btn--light" href="#reserve">Reserve a table</a>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="menu.html">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#room">The room</a>
+        <a href="#visit">Visit &amp; hours</a>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Contact</h3>
+        <a href="tel:+37120372938">+371 20 372 938</a>
+        <a href="mailto:reservations@himalaya.lv">reservations@himalaya.lv</a>
+        <p class="footer__addr">Blaumaņa iela 14, Rīga</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Himalaya on Instagram">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Himalaya on Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <p>© <span data-year>2026</span> Himalaya, Riga. All rights reserved.</p>
+      <p>Book direct, always.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
